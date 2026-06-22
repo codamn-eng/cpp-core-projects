@@ -27,6 +27,7 @@ int main(){
         	
 			cout<<"\nChoose a game mode(1-4): ";
 			cin>>choice;
+
         if(choice==1){
         	int dr=(rand()%6)+1;
         	cout<<"\n[Game Dice Roll]"<<endl;
@@ -36,6 +37,7 @@ int main(){
         		cout<<"You won 30 coins!"<<endl;
         		coins +=30;
 			}
+
 			else {
 				cout<<"\nUh....oh! You rolled a "<<dr<<" [ODD]"<<endl;
 				cout<<"You lost 20 coins!"<<endl;
@@ -50,11 +52,13 @@ int main(){
 			cout<<"The computer has chosen a secret number between 1 and 5."<<endl;
 			cout<<"Enter your guess: ";
 			cin>>guess;
+
 			if(guess==sn){
 				cout<<"Correct! The secret number was "<<sn<<endl;
 				cout<<"You won 50 coins!"<<endl;
 				coins+=50;
 			}
+
 			else{
 				cout<<"Wrong! The secret number was "<<sn<<endl;
 				cout<<"You lost 30 coins"<<endl;
@@ -66,18 +70,10 @@ int main(){
 		cout<<"\nYour current balance is "<<coins<<" coins"<<endl;
 	}
 	
-	
-	
-	
-	
-	
-	
-	
 		else if(choice==4){
 			break;
 		}
 	}
-
 
 	if(coins<=0){
 		cout<<"\nYou lost all the coins, Try Again!"<<endl;
@@ -90,40 +86,6 @@ int main(){
 	cout<<"============================================================";
 	
 	}
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
+
 	return 0;
 }
